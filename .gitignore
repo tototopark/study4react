@@ -38,3 +38,13 @@ pnpm-debug.log*
 Thumbs.db
 ehthumbs.db
 Desktop.ini
+
+# API Secrets & Configurations
+src/utils/api.js
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+

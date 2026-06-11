@@ -1,0 +1,3 @@
+git add .
+git commit -m "Translate all Korean texts and comments to English, fix YouTube API endpoint"
+git push origin main
