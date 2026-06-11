@@ -19,7 +19,7 @@ const Channel = () => {
     useEffect(() => {
         const fetchResults = async () => {
             try {
-                const data = await fetchFromAPI(`channels?part=snippet&id=${channelId}`);
+                const data = await fetchFromAPI(`channels?part=snippet,brandingSettings,statistics&id=${channelId}`);
                 setChannelDetail(data.items[0]);
                 
                 const videosData = await fetchFromAPI(`search?channelId=${channelId}&part=snippet%2Cid&order=date`);
@@ -46,13 +46,13 @@ const Channel = () => {
 
     return (
         <Main 
-            title = "유튜브 채널"
-            description="유튜브 채널페이지입니다.">
+            title = "YouTube Channel"
+            description="YouTube Channel detail and videos page.">
             
             <section id='channel' className={channelPageClass}>
                 {channelDetail && (
                     <div className='channel__inner'>
-                        <div className='channel__header' style={{ backgroundImage: `url(${channelDetail.brandingSettings.image.bannerExternalUrl})` }}>
+                        <div className='channel__header' style={{ backgroundImage: `url(${channelDetail.brandingSettings?.image?.bannerExternalUrl || ''})` }}>
                             <div className='circle'>
                                 <img src={channelDetail.snippet.thumbnails.high.url} alt={channelDetail.snippet.title} />
                             </div>
@@ -61,16 +61,16 @@ const Channel = () => {
                             <h3 className='title'>{channelDetail.snippet.title}</h3>
                             <p className='desc'>{channelDetail.snippet.description}</p>
                             <div className='info'>
-                                <span><CiBadgeDollar />{channelDetail.statistics.subscriberCount}</span>
-                                <span><CiMedal />{channelDetail.statistics.videoCount}</span>
-                                <span><CiRead />{channelDetail.statistics.viewCount}</span>
+                                <span><CiBadgeDollar />{channelDetail.statistics?.subscriberCount || 0}</span>
+                                <span><CiMedal />{channelDetail.statistics?.videoCount || 0}</span>
+                                <span><CiRead />{channelDetail.statistics?.viewCount || 0}</span>
                             </div>
                         </div>
                         <div className="channel__video video__inner search">
                             <VideoSearch videos={channelVideo} />
                         </div>
                         <div className="channel__more">
-                            {nextPageToken && <button onClick={loadMoreVideos}>더 보기</button>}
+                            {nextPageToken && <button onClick={loadMoreVideos}>Load More</button>}
                         </div>
                     </div>
                 )}

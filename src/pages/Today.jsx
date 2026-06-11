@@ -17,11 +17,11 @@ const Today = () => {
 
     return (
         <Main 
-            title = "추천 영상"
-            description="오늘의 추천 유튜브 영상입니다.">
+            title = "Recommended Videos"
+            description="Our recommended YouTube programming videos.">
             
             <section id='todayPage' className={todayPageClass}>
-                <h2>🥰 오늘의 추천 영상입니다.</h2>
+                <h2>🥰 Today's Recommended Videos</h2>
 
                 {todayText.map((today, key) => (
                     <div className='today__inner' key={key}>

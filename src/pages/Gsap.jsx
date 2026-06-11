@@ -17,11 +17,11 @@ const Gsap = () => {
 
     return (
         <Main 
-            title = "GSAP 사이트"
-            description="GSAP 사이트 튜토리얼 강의입니다.">
+            title = "GSAP Parallax"
+            description="GSAP animation and parallax scrolling effect tutorials.">
            
             <section id='gsapPage' className={gsapPageClass}>
-                <h2>😄 창의적 사이트를 만들고 싶다면!</h2>
+                <h2>😄 Create Immersive, Interactive Websites!</h2>
                 <div className="video__inner">
                     <VideoCard videos={gsapText} />
                 </div>

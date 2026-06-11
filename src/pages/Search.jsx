@@ -40,17 +40,17 @@ const Search = () => {
 
     return (
         <Main 
-            title = "유투브 검색"
-            description="유튜브 검색 결과 페이지입니다.">
+            title = "YouTube Search"
+            description="YouTube Search results page.">
             
             <section id='searchPage' className={searchPageClass}>
-                <h2>🤠 <em>{searchId}</em> 검색 결과입니다.</h2>
+                <h2>🤠 Search Results for: <em>{searchId}</em></h2>
                 <div className="video__inner search">
                     <VideoSearch videos={videos} />
                 </div>
                 <div className='video__more'>
                     {nextPageToken && (
-                        <button onClick={handleLoadMore}>더 보기</button>
+                        <button onClick={handleLoadMore}>Load More</button>
                     )}
                 </div>
             </section>

@@ -23,8 +23,8 @@ const Video = () => {
 
     return (
         <Main 
-            title = "유튜브 비디오 영상"
-            description="유튜브 비디오 영상을 볼 수 있습니다.">
+            title = "YouTube Video Player"
+            description="Watch YouTube programming and development videos.">
             
             <section id='videoViewPage'>
                 {videoDetail && (

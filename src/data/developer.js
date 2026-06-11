@@ -1,85 +1,85 @@
 export const developerText = [
     {
         img: "https://yt3.googleusercontent.com/JU6k565OVstxx_h_7TbzE1aNXKzcxKl33zjPV4p649pqsgS7E3vb0meX9DB1_D_KviDoc4xM=s176-c-k-c0x00ffffff-no-rj",
-        name: "webstoryboy",
-        channelAddress: "https://www.youtube.com/@webstoryboy",
+        name: "study4react",
+        channelAddress: "https://www.youtube.com/@study4react",
         channelId: "UCsvQSv7EeCMHyYb9ENKAJZw"
     },
     {
         img: "https://yt3.googleusercontent.com/JuRcVt9OFQgqh7UL1LjihpVLEbjdNXt3tGq-IQfqRMT8wVXgWg_tzyz0S_GVsgqkB3ucBC5fqeY=s176-c-k-c0x00ffffff-no-rj",
-        name: "조코딩 JoCoding",
+        name: "JoCoding",
         channelAddress: "https://www.youtube.com/@jocoding",
         channelId: "UCQNE2JmbasNYbjGAcuBiRRg"
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaSNRWU5nI-gDyzEdtbhpLqWg8wXNs-FQHf35iMCOw=s176-c-k-c0x00ffffff-no-rj",
-        name: "생활코딩",
+        name: "Life Coding",
         channelAddress: "https://www.youtube.com/@coohde",
         channelId: "UCvc8kv-i5fvFTJBFAk6n1SA"
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaSn88PvVXWN_Wy5vSr-5Eo_NGDdw_apL6bM7QKfCw=s176-c-k-c0x00ffffff-no-rj",
-        name: "노마드 코더 Nomad Coders",
+        name: "Nomad Coders",
         channelAddress: "https://www.youtube.com/@nomadcoders",
         channelId: "UCUpJs89fSBXNolQGOYKn0YQ"
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaSeGpiSPyozdunhf74J4oa2XWHPObm8bKTcbEU=s176-c-k-c0x00ffffff-no-rj",
-        name: "코딩하는거니",
+        name: "Gunny Coding",
         channelAddress: "https://www.youtube.com/@gunnycoding",
         channelId: "UCO7g158NWgLyn98z8v3zduA"
     },
     {
         img: "https://yt3.googleusercontent.com/iofg4f6THo3jyeap1GC23g5qsKD-w62Lu4U9EJBmZe8YtM1NhbNWz4WiyICAXXmwrgbnUh-FNQ=s176-c-k-c0x00ffffff-no-rj",
-        name: "워니코딩",
+        name: "Wonie Coding",
         channelAddress: "https://www.youtube.com/@WonieSong",
         channelId: "UC0uDM1xZMNBAoW2xnzhAQ7g"
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaRCkXnBnWEMfpo5c_TXB-tF0FxqiCfv5KoP_9IBC6A=s176-c-k-c0x00ffffff-no-rj",
-        name: "얄팍한 코딩사전",
+        name: "Yalco Coding Dictionary",
         channelAddress: "https://www.youtube.com/@yalco-coding",
         channelId: "UC2nkWbaJt1KQDi2r2XclzTQ"
     },
     {
         img: "https://yt3.googleusercontent.com/oLi5jJ2AKs_aYpR9UpUpu052M84WIE2j9cpnNb1VnpBHZMHVrTRPwrUIncJGu6--PVR-x-22=s176-c-k-c0x00ffffff-no-rj",
-        name: "개발하는 정대리",
+        name: "Developer Jeongdaeri",
         channelAddress: "https://www.youtube.com/@dev_jeongdaeri",
         channelId: "UCutO2H_AVmWHbzvE92rpxjA"
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaTw2ZRRi6UzhNeunJh03HOeAnKScgRJygpN7_MsVQ=s176-c-k-c0x00ffffff-no-rj",
-        name: "코딩애플",
+        name: "Coding Apple",
         channelAddress: "https://www.youtube.com/@codingapple",
         channelId: "UCSLrpBAzr-ROVGHQ5EmxnUg"
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaRfTsQsimyyMrWugbbogh_EdsCWWQsKVqh5Fdvq=s176-c-k-c0x00ffffff-no-rj",
-        name: "김왼손의 왼손코딩",
+        name: "Left-handed Coding",
         channelAddress: "https://www.youtube.com/@leftykhim",
         channelId: "UC0h8NzL2vllvp3PjdoYSK4g"
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaSXgyXVlJGDyr1IaQgHJlGvc4wcFcZJ4S35NATdrYA=s176-c-k-c0x00ffffff-no-rj",
-        name: "제주코딩베이스캠프",
+        name: "Jeju Coding Camp",
         channelAddress: "https://www.youtube.com/@jejucodingcamp",
         channelId: "UC4GnvNKtuJ4cqWsYjxNxAEQ"
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaQyV-QwNnxxLKCnfHZrfsGNx7fqFD9YSQ_lweIx6w=s176-c-k-c0x00ffffff-no-rj",
-        name: "나도코딩",
+        name: "Nado Coding",
         channelAddress: "https://www.youtube.com/@nadocoding",
         channelId: "UC7iAOLiALt2rtMVAWWl4pnw"
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaTiHU0ol325VdijS5AX4DQomGs6zlD_y_v0I0A6=s176-c-k-c0x00ffffff-no-rj",
-        name: "라매개발자",
+        name: "Lame Developer",
         channelAddress: "https://www.youtube.com/@lamedev",
         channelId: "UCr3lkp7TJiJTCY4ffRQ1m2A"
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaSnppVkSh38WlQrn-7FzBAqlJpMLdGq4jS2GGHzgQ=s176-c-k-c0x00ffffff-no-rj",
-        name: "드림코딩",
+        name: "Dream Coding",
         channelAddress: "https://www.youtube.com/@dream-coding",
         channelId: "UC_4u-bXaba7yrRz_6x6kb_w"
     },
@@ -91,19 +91,19 @@ export const developerText = [
     },
     {
         img: "https://yt3.googleusercontent.com/x5DWPPquVbSkeJ-UCVuPfnd6nzbkSCkSaXuxRUnD1yGYWixNPErHqMQP4bhP6M86oQcH7pcm=s176-c-k-c0x00ffffff-no-rj",
-        name: "짐코딩 GYM CODING",
+        name: "Gym Coding",
         channelAddress: "https://www.youtube.com/@gymcoding",
         channelId: "UCZ30aWiMw5C8mGcESlAGQbA"
     },
     {
         img: "https://yt3.googleusercontent.com/PVbwh8OLmp3dTofJ7vmv6zfoRKiFgIvL9SsTYaermGxW3Ga6vONSfC7ymrgpO6gUCd9nKcZp0Sc=s176-c-k-c0x00ffffff-no-rj",
-        name: "프롱트",
+        name: "Frongt",
         channelAddress: "https://www.youtube.com/@frongt",
         channelId: "UCku8mOp8y05Cm6sb9Rp0jMQ"
     },
     {
         img: "https://yt3.googleusercontent.com/1gLFRSPxZUYjlGG-Ap7B2bymZkdp4fFuSTAntouex6mdUQUZ2lA8kWMrzKOLHAdfkzjopcntU7E=s176-c-k-c0x00ffffff-no-rj",
-        name: "프로그래머 김플 스튜디오",
+        name: "Kimfl Studio",
         channelAddress: "https://www.youtube.com/@kimfl",
         channelId: "UCdNSo3yB5-FRTFGbUNKNnwQ"
     },
@@ -121,13 +121,13 @@ export const developerText = [
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaQneLC0nfXjK4QaNPSG1lZXCUZtuhoFdBtYz1hH=s176-c-k-c0x00ffffff-no-rj",
-        name: "코딩알려주는누나",
+        name: "Coding Sister",
         channelAddress: "https://www.youtube.com/@user-yu8so2ck1z",
         channelId: "UCfBvs0ZJdTA43NQrnI9imGA"
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaQxJlRUxIrCv4zw_kfUsqKHAm1rN32SHAU8Iwla=s176-c-k-c0x00ffffff-no-rj",
-        name: "동빈나",
+        name: "Dongbin Na",
         channelAddress: "https://www.youtube.com/@dongbinna",
         channelId: "UChflhu32f5EUHlY7_SetNWw"
     },
@@ -169,13 +169,13 @@ export const developerText = [
     },
     {
         img: "https://yt3.googleusercontent.com/a3vK_ZCS_QUX19CV2Xx1RY-CgR7DQzpeWk14UFbKdDv0Ryjc_FPf6Uo4-8NPi34deUay87eusQ=s176-c-k-c0x00ffffff-no-rj",
-        name: "빔캠프 CSS",
+        name: "Veamcamp CSS",
         channelAddress: "https://www.youtube.com/@veamcamp",
         channelId: "UCvx57s_ZBt5VG4fvlStiq2g"
     },
     {
         img: "https://yt3.googleusercontent.com/wr8dNnJ8dSHjBsHKag3O6ZCKmxJvnxqhpPi-E6sWf83JYKxnevU2iSt3FzLxjzrZOCTRpbi53mg=s176-c-k-c0x00ffffff-no-rj",
-        name: "코딩카페1",
+        name: "Coding Cafe 1",
         channelAddress: "https://www.youtube.com/@CodingCafe1",
         channelId: "UCt76J5CYnXL-uoJmQPG2Azw"
     },
@@ -199,13 +199,13 @@ export const developerText = [
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaQOeqOOHYrdr9qaOxYqujnMoTvladljn12PeOdeVA=s176-c-k-c0x00ffffff-no-rj",
-        name: "디자인베이스",
+        name: "Design Base",
         channelAddress: "https://www.youtube.com/@designbase",
         channelId: "UCvYnDMeL-PFZhfIz6oc_U-Q"
     },
     {
         img: "https://yt3.googleusercontent.com/ytc/AOPolaRq6HIiAsf1pv1CHAlIIM6MdbnaX0jqpTCOyIM5TA=s176-c-k-c0x00ffffff-no-rj",
-        name: "야무",
+        name: "Yamoo9",
         channelAddress: "https://www.youtube.com/@yamoo9",
         channelId: "UCTZRL_OwTjiXYoTjwWg4bww"
     },

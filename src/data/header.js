@@ -14,27 +14,27 @@ import { AiOutlineInstagram } from "react-icons/ai";
 
 export const headerMenus = [
     {
-        title: "웹스토리보이",
+        title: "Study4React Home",
         icon: <CiBaseball />,
         src: "/"
     },
     {
-        title: "추천 영상",
+        title: "Recommended Videos",
         icon: <CiMoneyBill />,
         src: "/today"
     },
     {
-        title: "추천 개발자",
+        title: "Top Developers",
         icon: <CiCoins1 />,
         src: "/developer"
     },
     {
-        title: "웹디자인기능사",
+        title: "Web Design Prep",
         icon: <CiBoxes />,
         src: "/webd"
     },
     {
-        title: "웹표준 사이트",
+        title: "Web Standard Sites",
         icon: <CiBullhorn />,
         src: "/website"
     },
@@ -44,12 +44,12 @@ export const headerMenus = [
         src: "/gsap"
     },
     {
-        title: "포트폴리오 사이트",
+        title: "Portfolio Sites",
         icon: <CiDumbbell />,
         src: "/port"
     },
     {
-        title: "유튜브 클론 사이트",
+        title: "YouTube Clone Projects",
         icon: <CiFries />,
         src: "/youtube"
     },
@@ -57,8 +57,8 @@ export const headerMenus = [
 
 export const searchKeyword = [
     {
-        title: "webstoryboy",
-        src: "/search/webstoryboy"
+        title: "study4react",
+        src: "/search/study4react"
     },
     {
         title: "HTML",
@@ -105,22 +105,22 @@ export const searchKeyword = [
 export const snsLink = [
     {
         title: "github",
-        url: "https://github.com/webstoryboy",
+        url: "https://github.com/study4react",
         icon: <AiFillGithub />
     },
     {
         title: "youtube",
-        url: "https://www.youtube.com/webstoryboy",
+        url: "https://www.youtube.com/study4react",
         icon: <AiFillYoutube />
     },
     {
         title: "codepen",
-        url: "https://codepen.io/webstoryboy",
+        url: "https://codepen.io/study4react",
         icon: <AiOutlineCodepen />
     },
     {
         title: "instagram",
-        url: "https://www.instagram.com/webstoryboy",
+        url: "https://www.instagram.com/study4react",
         icon: <AiOutlineInstagram />
     },
 ]

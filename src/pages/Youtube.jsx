@@ -17,11 +17,11 @@ const Youtube = () => {
 
     return (
         <Main 
-            title = "유튜브 사이트"
-            description="유튜브 사이트 튜토리얼 강의입니다.">
+            title = "YouTube Clone Projects"
+            description="Learn how to build full-stack custom YouTube clone applications.">
             
             <section id='portPage' className={youtubePageClass}>
-                <h2>😄 나만의 유튜브 사이트 만들기</h2>
+                <h2>😄 Build Your Custom Video Library Website</h2>
                 <div className="video__inner">
                     <VideoCard videos={youtubeText} />
                 </div>

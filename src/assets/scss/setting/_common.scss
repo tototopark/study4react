@@ -1,10 +1,10 @@
 // 1_7. common.scss 설정하기
-                        
+
 //                             사이트에서 공통적으로 사용하는 부분을 설정하겠습니다.
-// // 출처: https://webstoryboy.co.kr/1967 [WEBSTORYBOY:티스토리]
+// // 출처: https://study4react.co.kr/1967 [study4react:bbb]
 // 이렇게 하면 SCSS 셋팅이 완료 되었지만 반영이 안됩니다. 
 //                             index.js에서 다음 파일을 추가하겠습니다.
-// 출처: https://webstoryboy.co.kr/1967 [WEBSTORYBOY:티스토리]
+// 출처: https://study4react.co.kr/1967 [study4react:티스토리]
 body {
     background-color: var(--black);
     color: var(--white);
@@ -14,7 +14,7 @@ body {
 section {
     padding: 40px;
 
-    @media (max-width: 800px){
+    @media (max-width: 800px) {
         padding: 20px;
     }
 
@@ -24,7 +24,7 @@ section {
 
         em {
             position: relative;
-            
+
             &::after {
                 content: '';
                 width: 100%;
@@ -45,6 +45,7 @@ section {
     opacity: 0;
     transition: opacity 0.5s;
 }
+
 .isLoaded {
     opacity: 1;
     transition: opacity 0.5s;
@@ -57,7 +58,7 @@ section {
         display: block;
         cursor: pointer;
         width: 100%;
-        
+
         &::before {
             content: '';
             width: 100%;

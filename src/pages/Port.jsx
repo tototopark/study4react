@@ -17,11 +17,11 @@ const Port = () => {
 
     return (
         <Main 
-            title = "포트폴리오 사이트"
-            description="포트폴리오 사이트 튜토리얼 강의입니다.">
+            title = "Portfolio Projects"
+            description="Learn how to build stunning developer portfolio websites.">
             
             <section id='portPage' className={portPageClass}>
-                <h2>🫣 나만의 포트폴리오 사이를 만들고 싶다면.</h2>
+                <h2>🫣 Build Your Professional Developer Portfolio</h2>
                 <div className="video__inner">
                     <VideoCard videos={portfolioText} />
                 </div>

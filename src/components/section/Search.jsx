@@ -17,7 +17,7 @@ const Search = () => {
         <div id='search'>
             <div className='search__inner'>
                 <label htmlFor='searchInput'>
-                    <span className='ir'>검색</span>
+                    <span className='ir'>Search</span>
                 </label>
                 <input 
                     type='search' 
@@ -25,7 +25,7 @@ const Search = () => {
                     id='searchInput' 
                     autoComplete='off'
                     className='search__input'
-                    placeholder='검색어를 입력해주세요!'
+                    placeholder='Search videos...'
                     onChange={e => setSearchKeyword(e.target.value)}
                     onKeyDown={e => {
                         if(e.key === 'Enter'){

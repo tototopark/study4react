@@ -1,27 +1,56 @@
-# 나만의 유튜브 사이트 만들기
+# Study4React: Custom YouTube Video Library Web Application
 
-이 강의는 React 프레임워크와 YouTube API를 이용하여 자신만의 간단한 영상 사이트를 만듭니다. React의 기본 개념을 이해하고, 컴포넌트를 구조화하고 상태를 관리하는 방법을 학습하며, 
-YouTube Data API를 활용하여 외부 데이터를 가져오는 방법을 익히고, API 응답을 처리하여 사용자에게 의미 있는 정보를 제공하는 방법을 이해합니다.
+A professional React-based web application designed as a custom video cataloging platform. Built to integrate seamlessly with the YouTube Data API to curate, search, and view specialized tech tutorials and developer videos in a clean, ad-free environment.
 
-## 완성작 보기
-미리보기 : [netlify](https://webs-youtube.netlify.app/)   
-미리보기 : [vercel](https://webs-youtube2.vercel.app/)   
+---
 
-## 사용스택
-- node.js를 설치하고 사용합니다. 
-- react를 사용하여 사이트를 완성합니다. 
-- youTube Api를 이용하여 데이터를 가져옵니다.
-- rapidapi를 이용하여 데이터를 가져옵니다.
-- netlify를 통해 사이트를 배포합니다.
-- vercel를 통해 사이트를 배포합니다.
-- git을 사용하여 파일을 관리합니다.
+## 1. Project Showcase & Key Features
 
-## 프로젝트 실행
-- react를 설치합니다. `npx create-react-app 타이틀`
-- react-router-dom을 설치합니다. `npm install react-router-dom`
-- axios를 설치합니다. `npm install axios`
-- react-icons을 설치합니다. `npm install react-icons`
-- react-player를 설치합니다. `npm install react-player`
-- sass를 설치합니다. `npm install sass`
-- react-helmet-async를 설치합니다. `npm install react-helmet-async`
-- swiper를 설치합니다. `npm install swiper`
+* **Custom Curation**: Curated lists of top developer channels, tech stacks, and specialized web design prep courses.
+* **YouTube Data API Integration**: Real-time query fetching and playlist mapping from YouTube.
+* **RapidAPI Integration**: High-speed secondary query feeds for developer profile content.
+* **Responsive Video Player**: Implemented using `react-player` for smooth playback and custom layout controls.
+* **Dynamic Search & Filtering**: Client-side filtering and keywords navigation for fast content access.
+
+---
+
+## 2. Technology Stack & Packages
+
+This application is built with modern front-end libraries:
+- **Core Framework**: React.js (v18)
+- **Routing**: `react-router-dom` (v6) for seamless Single Page Application (SPA) navigation.
+- **HTTP Client**: `axios` for standardizing asynchronous REST API requests to YouTube and RapidAPI.
+- **Styling**: `Sass (SCSS)` for modular, clean, variables-based styling structures.
+- **UI Components**: `react-icons` for clean inline SVG icons, and `swiper` for touch-responsive carousels.
+- **SEO Optimization**: `react-helmet-async` for managing dynamic document metadata (title, descriptions) per page route.
+
+---
+
+## 3. Getting Started
+
+### Prerequisites
+Ensure you have Node.js (v16+) installed.
+
+### Installation
+1. Clone the repository and navigate to the directory:
+   ```bash
+   cd study4react
+   ```
+2. Install the project dependencies:
+   ```bash
+   npm install
+   ```
+3. Acquire a Google YouTube Data API Key and save it in a `.env` file at the root directory:
+   ```env
+   REACT_APP_YOUTUBE_API_KEY=your_youtube_api_key_here
+   ```
+
+### Execution
+* Run the local development server:
+   ```bash
+   npm start
+   ```
+* Build for production:
+   ```bash
+   npm run build
+   ```
